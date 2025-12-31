@@ -1,13 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
     monospace;
 }
+/* 
+
+## 📁 Step 3: Project Structure
+```
+levelup-web/
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── StatsCard.jsx
+│   │   └── HeatMap.jsx
+│   ├── pages/
+│   │   ├── Login.jsx
+│   │   ├── SignUp.jsx
+│   │   ├── Dashboard.jsx
+│   │   ├── Analytics.jsx
+│   │   ├── Goals.jsx
+│   │   └── Journal.jsx
+│   ├── App.js
+│   ├── index.js
+│   └── index.css
+├── package.json
+└── tailwind.config.js */
